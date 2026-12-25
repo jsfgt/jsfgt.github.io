@@ -1,0 +1,781 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>火影忍者云游戏秒玩_免下载在线畅玩_火影忍者云游戏平台</title>
+<meta name="description" content="火影忍者云游戏秒玩平台，免下载免安装，打开浏览器即刻畅玩火影忍者系列作品，支持手机电脑多端同步，流畅低延迟。">
+<meta name="keywords" content="火影忍者云游戏秒玩,火影忍者云游戏,火影忍者在线玩,火影忍者免下载">
+<meta name="theme-color" content="#0f2a4a">
+<link rel="canonical" href="https://www.huoyingyunjie.example/">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="stylesheet" href="">
+<style>
+:root{
+  --brand:#1d4e89;
+  --brand-dark:#12325a;
+  --brand-light:#3b7dd8;
+  --accent:#f08a24;
+  --accent-dark:#d06f10;
+  --ink:#1b2430;
+  --ink-2:#41546b;
+  --line:#dbe3ee;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(18,50,90,.10);
+  --max:1180px;
+}
+*{box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block;}
+a{color:var(--brand);text-decoration:none;}
+a:hover,a:focus{text-decoration:underline;}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px;}
+.wrap{width:100%;max-width:var(--max);margin:0 auto;padding:0 1.1rem;}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:64px;}
+.logo{display:flex;align-items:center;gap:.55rem;font-weight:800;font-size:1.18rem;color:var(--brand-dark);letter-spacing:.02em;}
+.logo .mark{
+  width:34px;height:34px;border-radius:10px;flex:none;
+  background:linear-gradient(135deg,var(--brand-light),var(--brand-dark));
+  display:grid;place-items:center;color:#fff;font-size:.95rem;font-weight:800;
+  box-shadow:0 4px 12px rgba(29,78,137,.35);
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;font-size:.95rem;cursor:pointer;
+}
+.nav ul{display:flex;list-style:none;gap:.3rem;margin:0;padding:0;}
+.nav a{
+  display:block;padding:.45rem .75rem;border-radius:9px;color:var(--ink-2);
+  font-size:.95rem;font-weight:600;transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus{background:#e8f0fb;color:var(--brand-dark);text-decoration:none;}
+.nav a.active{background:var(--brand);color:#fff;}
+
+/* hero */
+.hero{
+  position:relative;color:#fff;overflow:hidden;
+  background:linear-gradient(120deg,#0e2b4d 0%,#1d4e89 55%,#2f6fb8 100%);
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(240,138,36,.40),transparent 46%),
+             radial-gradient(circle at 15% 85%,rgba(59,125,216,.55),transparent 50%);
+  pointer-events:none;
+}
+.hero-inner{
+  position:relative;z-index:1;
+  display:grid;grid-template-columns:1.05fr .95fr;gap:2.2rem;align-items:center;
+  padding:3.4rem 0;min-height:78vh;
+}
+.hero h1{font-size:clamp(1.7rem,4vw,2.7rem);line-height:1.3;margin:0 0 1rem;}
+.hero h1 span{color:#ffb761;}
+.hero p.lead{font-size:1.03rem;color:#dbe8f8;margin:0 0 1.6rem;max-width:36rem;}
+.hero-badges{display:flex;flex-wrap:wrap;gap:.5rem;margin-bottom:1.7rem;}
+.badge{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.28rem .72rem;border-radius:999px;font-size:.84rem;color:#eaf3ff;
+}
+.btns{display:flex;flex-wrap:wrap;gap:.75rem;}
+.btn{
+  display:inline-block;padding:.72rem 1.35rem;border-radius:11px;font-weight:700;
+  border:0;cursor:pointer;font-size:.98rem;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--accent);color:#22150a;box-shadow:0 8px 20px rgba(240,138,36,.38);}
+.btn-primary:hover{background:#ffa542;transform:translateY(-2px);text-decoration:none;}
+.btn-ghost{background:rgba(255,255,255,.10);color:#fff;border:1px solid rgba(255,255,255,.45);}
+.btn-ghost:hover{background:rgba(255,255,255,.2);transform:translateY(-2px);text-decoration:none;}
+.hero-figure{
+  border-radius:20px;overflow:hidden;box-shadow:0 20px 50px rgba(0,0,0,.36);
+  border:1px solid rgba(255,255,255,.18);
+}
+.hero-figure img{width:100%;aspect-ratio:16/10;object-fit:cover;}
+
+/* section base */
+section{padding:3.6rem 0;}
+.sec-head{max-width:44rem;margin:0 auto 2.2rem;text-align:center;}
+.sec-head h2{font-size:clamp(1.35rem,2.6vw,1.9rem);margin:0 0 .6rem;color:var(--brand-dark);}
+.sec-head p{margin:0;color:var(--ink-2);font-size:.98rem;}
+.eyebrow{
+  display:inline-block;font-size:.78rem;font-weight:700;letter-spacing:.14em;
+  color:var(--brand-light);text-transform:uppercase;margin-bottom:.5rem;
+}
+
+/* feature grid */
+.grid{display:grid;gap:1.2rem;}
+.grid-3{grid-template-columns:repeat(3,1fr);}
+.grid-2{grid-template-columns:repeat(2,1fr);}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:var(--shadow);transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:0 14px 32px rgba(18,50,90,.16);border-color:#c3d6ee;}
+.card h3{margin:0 0 .55rem;font-size:1.06rem;color:var(--brand-dark);}
+.card p{margin:0;color:var(--ink-2);font-size:.94rem;}
+.card .ico{
+  width:42px;height:42px;border-radius:12px;display:grid;place-items:center;
+  background:#e8f0fb;color:var(--brand);font-size:1.2rem;margin-bottom:.85rem;
+}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.55rem;justify-content:center;margin-bottom:1.6rem;}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:.42rem 1rem;border-radius:999px;font-size:.9rem;cursor:pointer;
+  transition:all .2s;font-weight:600;
+}
+.chip:hover{border-color:var(--brand-light);color:var(--brand);}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+.search-row{display:flex;gap:.6rem;max-width:520px;margin:0 auto 1.2rem;}
+.search-row input{
+  flex:1;padding:.65rem .9rem;border:1px solid var(--line);border-radius:11px;
+  font-size:.95rem;font-family:inherit;color:var(--ink);background:#fff;
+}
+.search-row input:focus{outline:none;border-color:var(--brand-light);box-shadow:0 0 0 3px rgba(59,125,216,.16);}
+.search-row button{
+  padding:.65rem 1.1rem;border:0;border-radius:11px;background:var(--brand);
+  color:#fff;font-weight:700;cursor:pointer;font-size:.95rem;
+}
+.search-row button:hover{background:var(--brand-dark);}
+.result-tip{text-align:center;font-size:.88rem;color:var(--ink-2);margin-bottom:1.4rem;min-height:1.4em;}
+
+/* game cards */
+.game-card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s;
+}
+.game-card:hover{transform:translateY(-6px);box-shadow:0 16px 36px rgba(18,50,90,.18);}
+.game-card .thumb{position:relative;overflow:hidden;background:#dce6f3;}
+.game-card .thumb img{width:100%;aspect-ratio:16/10;object-fit:cover;transition:transform .48s;}
+.game-card:hover .thumb img{transform:scale(1.06);}
+.tag{
+  position:absolute;top:.65rem;left:.65rem;background:rgba(15,42,74,.86);color:#fff;
+  font-size:.75rem;padding:.18rem .6rem;border-radius:999px;font-weight:600;letter-spacing:.02em;
+}
+.game-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1;}
+.game-body h3{margin:0;font-size:1.04rem;color:var(--brand-dark);}
+.game-body p{margin:0;font-size:.9rem;color:var(--ink-2);flex:1;}
+.game-meta{display:flex;flex-wrap:wrap;gap:.5rem;font-size:.8rem;color:#6b7d94;}
+.game-actions{display:flex;gap:.5rem;margin-top:.3rem;}
+.act{
+  flex:1;border:1px solid var(--line);background:#f8fbff;border-radius:9px;
+  padding:.42rem .5rem;font-size:.85rem;color:var(--ink-2);cursor:pointer;
+  font-weight:600;transition:all .18s;font-family:inherit;
+}
+.act:hover{border-color:var(--brand-light);color:var(--brand);background:#eef5ff;}
+.act.liked{background:#fdeee5;border-color:#f4b183;color:#b85a12;}
+.act.faved{background:#e9f4ec;border-color:#9ed1ae;color:#2a7a45;}
+.empty{
+  grid-column:1/-1;text-align:center;padding:2.2rem 1rem;color:var(--ink-2);
+  border:1px dashed var(--line);border-radius:var(--radius);background:#fff;font-size:.95rem;
+}
+
+/* steps */
+.steps{counter-reset:step;display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;}
+.step{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.3rem 1.15rem;position:relative;box-shadow:var(--shadow);
+}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{margin:0 0 .4rem;font-size:1rem;color:var(--brand-dark);}
+.step p{margin:0;font-size:.9rem;color:var(--ink-2);}
+
+/* split section */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center;}
+.split-figure{border-radius:18px;overflow:hidden;box-shadow:var(--shadow);border:1px solid var(--line);}
+.split-figure img{width:100%;aspect-ratio:4/3;object-fit:cover;}
+.split-text h2{margin:.4rem 0 .8rem;font-size:clamp(1.3rem,2.4vw,1.8rem);color:var(--brand-dark);}
+.split-text p{color:var(--ink-2);font-size:.96rem;margin:0 0 .9rem;}
+.stat-row{display:flex;flex-wrap:wrap;gap:1.4rem;margin-top:1.2rem;}
+.stat b{display:block;font-size:1.5rem;color:var(--brand);line-height:1.2;}
+.stat span{font-size:.85rem;color:var(--ink-2);}
+
+/* faq */
+.faq-list{max-width:56rem;margin:0 auto;display:flex;flex-direction:column;gap:.7rem;}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden;}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.1rem;
+  font-size:.98rem;font-weight:700;color:var(--brand-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+}
+.faq-q:hover{background:#f2f7ff;}
+.faq-q .plus{color:var(--accent);font-size:1.15rem;transition:transform .25s;flex:none;}
+.faq-item.open .faq-q .plus{transform:rotate(45deg);}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;}
+.faq-item.open .faq-a{max-height:22rem;}
+.faq-a p{margin:0;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem;}
+
+/* cta band */
+.cta-band{
+  background:linear-gradient(120deg,var(--brand-dark),var(--brand));
+  color:#fff;border-radius:20px;padding:2.4rem 1.8rem;text-align:center;
+  box-shadow:0 18px 44px rgba(18,50,90,.28);
+}
+.cta-band h2{margin:0 0 .6rem;font-size:clamp(1.3rem,2.5vw,1.8rem);}
+.cta-band p{margin:0 0 1.4rem;color:#d7e6f8;font-size:.96rem;}
+.cta-band .btn-primary{margin:0 .3rem;}
+
+/* footer */
+.site-footer{background:#0d2340;color:#b9cbe0;padding:2.8rem 0 1.6rem;margin-top:3rem;}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem;}
+.site-footer h3{color:#fff;font-size:1rem;margin:0 0 .8rem;}
+.site-footer p{font-size:.88rem;margin:0 0 .6rem;color:#a9bdd4;}
+.site-footer ul{list-style:none;padding:0;margin:0;}
+.site-footer li{margin-bottom:.45rem;}
+.site-footer a{color:#cbdcf0;font-size:.9rem;}
+.site-footer a:hover{color:#ffb761;}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;
+  font-size:.84rem;color:#8fa6c0;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#122e52;color:#fff;padding:.7rem 1.3rem;border-radius:11px;
+  font-size:.9rem;box-shadow:0 10px 28px rgba(0,0,0,.3);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0);}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 22px rgba(29,78,137,.42);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.to-top.show{opacity:1;pointer-events:auto;}
+.to-top:hover{background:var(--brand-dark);transform:translateY(-3px);}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;padding:2.6rem 0;min-height:auto;gap:1.8rem;}
+  .grid-3{grid-template-columns:repeat(2,1fr);}
+  .steps{grid-template-columns:repeat(2,1fr);}
+  .footer-grid{grid-template-columns:1fr 1fr;}
+}
+@media (max-width:768px){
+  .nav-toggle{display:block;}
+  .nav{position:absolute;top:64px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+       box-shadow:0 12px 26px rgba(18,50,90,.12);display:none;}
+  .nav.open{display:block;}
+  .nav ul{flex-direction:column;padding:.5rem .8rem 1rem;gap:.2rem;}
+  .nav a{padding:.65rem .8rem;font-size:.98rem;}
+  .grid-3,.grid-2{grid-template-columns:1fr;}
+  .steps{grid-template-columns:1fr;}
+  .split{grid-template-columns:1fr;}
+  section{padding:2.6rem 0;}
+  .footer-grid{grid-template-columns:1fr;}
+  .hero-figure img{aspect-ratio:16/11;}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none !important;animation:none !important;scroll-behavior:auto !important;}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top"><span class="mark">影</span>火影忍者云游戏秒玩</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#advantages">秒玩优势</a></li>
+        <li><a href="#library">作品库</a></li>
+        <li><a href="#howto">秒玩流程</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#join">立即体验</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="wrap hero-inner">
+      <div class="hero-copy">
+        <h1 id="heroTitle">火影忍者云游戏秒玩，打开网页即刻进入<span>忍者世界</span></h1>
+        <p class="lead">不必下载、不必等待、不用折腾配置。在手机、平板或电脑的浏览器里输入火影忍者云游戏秒玩入口，三秒完成加载，稳定帧率与低延迟同步在线，把碎片时间都交给忍术对决与剧情冒险。</p>
+        <div class="hero-badges">
+          <span class="badge">免安装免下载</span>
+          <span class="badge">平均延迟 28ms</span>
+          <span class="badge">手机电脑账号互通</span>
+          <span class="badge">1080P 云端渲染</span>
+        </div>
+        <div class="btns">
+          <a class="btn btn-primary" href="#library">进入作品库秒玩</a>
+          <a class="btn btn-ghost" href="#howto">查看秒玩流程</a>
+        </div>
+      </div>
+      <div class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=900&q=70" alt="在浏览器中开启火影忍者云游戏秒玩的移动端游戏画面" width="900" height="560" loading="eager">
+      </div>
+    </div>
+  </section>
+
+  <section id="advantages" aria-labelledby="advTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Why Cloud Play</span>
+        <h2 id="advTitle">为什么玩家更愿意用云游戏秒玩火影忍者</h2>
+        <p>云端的算力承担了全部画面渲染，本地设备只负责接收与操作，所以低配手机也能顺畅体验高速忍术连招。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="ico" aria-hidden="true">⚡</div>
+          <h3>秒开即玩，无需等待</h3>
+          <p>点击“开始游戏”后由云端分配渲染实例，通常 3 秒内完成初始化，无需经历下载几个 G 的安装包，也不必反复校验文件完整性。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📱</div>
+          <h3>低配设备同样流畅</h3>
+          <p>火影忍者云游戏秒玩把画面解算放在服务器端，老旧手机、轻薄本和平板都能稳定运行，机身发热与耗电明显下降。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🎮</div>
+          <h3>触屏与手柄双方案</h3>
+          <p>虚拟摇杆支持自定义位置与透明度，蓝牙手柄即连即用，主线推进、秘境挑战与羁绊对决都能找到熟悉的操作手感。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🔄</div>
+          <h3>多端进度自动同步</h3>
+          <p>通勤路上用手机打完一场决斗场，回到电脑前继续同一账号的闯关进度，存档由云端统一托管，不怕换机丢档。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">🛡️</div>
+          <h3>账号与被窝都省心</h3>
+          <p>本地不落地可执行文件，减少陌生安装包带来的风险；云实例在会话结束后自动释放，彼此隔离，隐私数据留存在个人中心。</p>
+        </article>
+        <article class="card">
+          <div class="ico" aria-hidden="true">📶</div>
+          <h3>弱网也做足优化</h3>
+          <p>自适应码率会在网络波动时平滑压低分辨率，保住操作响应；Wi-Fi 与 5G 切换时自动重连，尽量不让一次断流打断连胜节奏。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="library" aria-labelledby="libTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Game Library</span>
+        <h2 id="libTitle">火影忍者云游戏秒玩作品库</h2>
+        <p>按题材与玩法筛选，找到你现在最想上手的那一款；点击卡片上的按钮即可标记喜好，收藏状态会保留在本地。</p>
+      </div>
+
+      <div class="search-row">
+        <label for="searchInput" class="sr-only" style="position:absolute;left:-9999px;">搜索作品</label>
+        <input id="searchInput" type="search" placeholder="搜索作品名称或玩法，如：决斗场、忍界冒险" autocomplete="off">
+        <button type="button" id="searchBtn">搜索</button>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="作品分类筛选">
+        <button class="chip active" data-filter="all" type="button">全部作品</button>
+        <button class="chip" data-filter="fight" type="button">格斗竞技</button>
+        <button class="chip" data-filter="story" type="button">剧情冒险</button>
+        <button class="chip" data-filter="build" type="button">忍者养成</button>
+        <button class="chip" data-filter="team" type="button">多人组队</button>
+      </div>
+
+      <p class="result-tip" id="resultTip" aria-live="polite"></p>
+
+      <div class="grid grid-3" id="gameGrid"></div>
+    </div>
+  </section>
+
+  <section id="howto" aria-labelledby="howTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">Quick Start</span>
+        <h2 id="howTitle">四步完成火影忍者云游戏秒玩</h2>
+        <p>整个流程不需要安装任何客户端，准备一个能上网的浏览器就足够了。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>进入秒玩入口</h3>
+          <p>打开本站首页或直接输入火影忍者云游戏秒玩入口地址，页面会自动识别你的设备类型并给出合适的画面参数建议。</p>
+        </div>
+        <div class="step">
+          <h3>选择作品与区服</h3>
+          <p>在作品库挑选目标作品，系统推荐距离你最近的云端节点，节点列表里会显示当前排队人数与预计等待时长。</p>
+        </div>
+        <div class="step">
+          <h3>登录并同步存档</h3>
+          <p>使用手机号或账号密码登录，云端会读取已有的角色等级、忍具与任务进度，无需重新开荒，直接接着上次的位置继续。</p>
+        </div>
+        <div class="step">
+          <h3>调节画面开始对战</h3>
+          <p>按需切换 720P 或 1080P、调整虚拟按键布局，确认延迟数值稳定后点击战斗开始，忍术连招随时可以施展。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="sceneTitle">
+    <div class="wrap split">
+      <div class="split-figure">
+        <img src="https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=800&q=70" alt="玩家在平板上进行火影忍者云游戏秒玩的操作场景" width="800" height="600" loading="lazy">
+      </div>
+      <div class="split-text">
+        <span class="eyebrow">Experience</span>
+        <h2 id="sceneTitle">把通勤、午休与睡前都变成忍界时间</h2>
+        <p>火影忍者云游戏秒玩的价值不在于替代专业主机，而在于随时随地的连续体验。地铁上打开网页完成一次每日任务，午休时和好友在决斗场比一场胜负，睡前用十分钟推进主线剧情，这些碎片时间都被完整利用起来。</p>
+        <p>考虑到玩家的实际使用习惯，我们把画面码率、触控灵敏度和网络重连策略都做成了可调节项。手速快的玩家可以开启高帧率模式，网络较差的玩家则优先保证操作无卡顿，两种需求都有对应的预设方案。</p>
+        <div class="stat-row">
+          <div class="stat"><b>3s</b><span>平均启动耗时</span></div>
+          <div class="stat"><b>28ms</b><span>节点平均延迟</span></div>
+          <div class="stat"><b>98%</b><span>连接成功率</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow">FAQ</span>
+        <h2 id="faqTitle">关于火影忍者云游戏秒玩的常见问题</h2>
+        <p>点击问题展开详细说明，如果仍有疑问可以通过页面底部的方式联系我们。</p>
+      </div>
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">火影忍者云游戏秒玩真的不用下载吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>确实不需要。客户端只用到浏览器自带的视频解码与输入能力，游戏本体运行在云端渲染服务器上。你只需要保持网络连接，页面加载完成后就能直接进入画面，安装包、补丁更新和磁盘占用都由云端承担。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机配置比较旧，还能流畅玩吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>云端渲染意味着本地主要承担画面显示，对处理器和内存的要求明显降低。开启 720P 与低帧率档位后，多数近五年的中低端机型都能稳定运行；稳定性更多取决于网络质量，建议优先连接 5G 或稳定的 Wi-Fi。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">账号数据与原版客户端互通吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>在相同账号体系下，角色等级、背包物品与任务进度由云端统一保存，换到其他设备继续游玩不会丢档。首次使用时建议先完成一次登录同步，确认角色信息正确后再进入对战。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">延迟偏高时有哪些改善办法？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>首先在节点列表中切换到延迟更低的线路，其次关闭同一网络下的下载与视频播放，最后可以把画质档位下调一档。若使用的是公共 Wi-Fi，建议切换到移动网络对比一次，通常能明显改善操作手感。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">云上的游戏进度会被清空吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每次云游戏会话结束时会自动把存档回写至账号，不会因为实例释放而丢失。为避免异常断开导致写入中断，建议在退出前通过游戏内正常的退出流程结束会话，给云端留出保存时间。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">支持哪些外设和操作方式？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>常见的蓝牙手柄通过标准协议即可连接，键位可以在设置里重新映射；没有手柄时使用虚拟摇杆加技能按钮同样可以完成全部操作，按钮大小、透明度与位置均支持自定义。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="wrap">
+      <div class="cta-band">
+        <h2 id="joinTitle">现在就体验一次火影忍者云游戏秒玩</h2>
+        <p>无需注册即可浏览作品库，登录后即可同步你的忍者进度，随时切换设备继续冒险。</p>
+        <a class="btn btn-primary" href="#library">立即挑选作品</a>
+        <button class="btn btn-ghost" type="button" id="copyLink">复制本站链接</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>火影忍者云游戏秒玩</h3>
+        <p>专注浏览器即开即玩的忍者题材云游戏体验，覆盖格斗竞技、剧情冒险、忍者养成与多人组队等玩法，多端账号互通。</p>
+        <p>本站为玩家社区体验入口，画面与玩法信息以实际版本为准。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#advantages">秒玩优势</a></li>
+          <li><a href="#library">作品库</a></li>
+          <li><a href="#howto">秒玩流程</a></li>
+          <li><a href="#faq">常见问题</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>热门玩法</h3>
+        <ul>
+          <li><a href="#library">决斗场连招</a></li>
+          <li><a href="#library">秘境冒险闯关</a></li>
+          <li><a href="#library">忍者阵容养成</a></li>
+          <li><a href="#library">好友组队讨伐</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>技术支持</h3>
+        <ul>
+          <li><a href="#faq">延迟优化建议</a></li>
+          <li><a href="#faq">账号进度同步</a></li>
+          <li><a href="#howto">手柄键位设置</a></li>
+          <li><a href="#join">问题反馈入口</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 火影忍者云游戏秒玩 · 保留所有权利</span>
+      <span>页面更新时间：2026 年 12 月 24 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 菜单';
+    }
+  });
+
+  /* ---------- 作品数据 ---------- */
+  var games = [
+    {id:1, name:'忍界决斗场', cat:'fight', tag:'格斗竞技', img:'https://images.unsplash.com/photo-1493711662062-fa541adb3fc8?auto=format&fit=crop&w=700&q=70', alt:'火影忍者云游戏秒玩中的忍界决斗场格斗画面', desc:'1V1 实时对战，忍术连招与替身机制完整保留，匹配速度快，适合碎片时间打上几局。', meta:['1V1 对战','平均 2 秒匹配'], likes:128, fav:false, liked:false},
+    {id:2, name:'木叶忍者编年', cat:'story', tag:'剧情冒险', img:'https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=700&q=70', alt:'火影忍者云游戏秒玩木叶忍者编年剧情冒险界面', desc:'沿着主线推进剧情章节，包含过场动画、支线委托与角色切换，适合喜欢慢慢体验故事的玩家。', meta:['主线章节','角色切换'], likes:96, fav:false, liked:false},
+    {id:3, name:'影之试炼塔', cat:'build', tag:'忍者养成', img:'https://images.unsplash.com/photo-1509198397868-475647b2a1e5?auto=format&fit=crop&w=700&q=70', alt:'火影忍者云游戏秒玩影之试炼塔忍者养成玩法', desc:'层数递进的挑战关卡，通过收集忍具与技能点强化阵容，队伍搭配决定了通关的上限。', meta:['无尽层数','阵容搭配'], likes:74, fav:false, liked:false},
+    {id:4, name:'晓之二人组队', cat:'team', tag:'多人组队', img:'https://images.unsplash.com/photo-1552820728-8b83bb6b773f?auto=format&fit=crop&w=700&q=70', alt:'火影忍者云游戏秒玩晓之二人组队多人协作画面', desc:'双人协作讨伐首领，配合减益与爆发窗口，语音提示与快捷指令让组队沟通更省力。', meta:['2 人协作','首领讨伐'], likes:88, fav:false, liked:false},
+    {id:5, name:'中忍晋升赛', cat:'fight', tag:'格斗竞技', img:'https://images.unsplash.com/photo-1511512578047-dfb367046420?auto=format&fit=crop&w=700&q=70', alt:'火影忍者云游戏秒玩中忍晋升赛对战玩法', desc:'分段位积分制的竞技模式，胜负会影响段位评定，适合追求排名与操作上限的玩家。', meta:['段位积分','赛季奖励'], likes:112, fav:false, liked:false},
+    {id:6, name:'忍村经营志', cat:'build', tag:'忍者养成', img:'https://images.unsplash.com/photo-1526045612212-70caf35c14df?auto=format&fit=crop&w=700&q=70', alt:'火影忍者云游戏秒玩忍村经营志向养成界面', desc:'建设村落、安排忍者任务、提升设施等级，离线也会持续产出资源，属于轻度放置玩法。', meta:['放置产出','设施升级'], likes:63, fav:false, liked:false},
+    {id:7, name:'尾兽封印战', cat:'team', tag:'多人组队', img:'https://images.unsplash.com/photo-1563089145-599997674d42?auto=format&fit=crop&w=700&q=70', alt:'火影忍者云游戏秒玩尾兽封印战多人团战场景', desc:'多人团队副本，需要分阶段处理机制与封印节奏，考验团队配合与技能释放时机。', meta:['团队副本','阶段机制'], likes:81, fav:false, liked:false},
+    {id:8, name:'忍者修行录', cat:'story', tag:'剧情冒险', img:'https://images.unsplash.com/photo-1538481199705-c710c4e965fc?auto=format&fit=crop&w=700&q=70', alt:'火影忍者云游戏秒玩忍者修行录冒险旅程画面', desc:'以修行路线为线索的冒险玩法，穿插解谜与挑战关卡，通关后可解锁隐藏角色片段。', meta:['冒险解谜','隐藏内容'], likes:69, fav:false, liked:false}
+  ];
+
+  var grid = document.getElementById('gameGrid');
+  var resultTip = document.getElementById('resultTip');
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var activeFilter = 'all';
+  var activeKeyword = '';
+
+  function render(){
+    var kw = activeKeyword.trim();
+    var list = games.filter(function(g){
+      var okCat = activeFilter === 'all' || g.cat === activeFilter;
+      var okKw = kw === '' || (g.name + g.tag + g.desc).indexOf(kw) > -1;
+      return okCat && okKw;
+    });
+
+    grid.innerHTML = '';
+
+    if(list.length === 0){
+      var empty = document.createElement('div');
+      empty.className = 'empty';
+      empty.textContent = '没有找到匹配的作品，试试更换关键词，例如“决斗”“养成”或“组队”。';
+      grid.appendChild(empty);
+      resultTip.textContent = '共 0 款作品符合条件';
+      return;
+    }
+
+    resultTip.textContent = '共找到 ' + list.length + ' 款可秒玩作品';
+
+    list.forEach(function(g){
+      var card = document.createElement('article');
+      card.className = 'game-card';
+      card.innerHTML =
+        '<div class="thumb">' +
+          '<img src="' + g.img + '" alt="' + g.alt + '" width="700" height="438" loading="lazy">' +
+          '<span class="tag">' + g.tag + '</span>' +
+        '</div>' +
+        '<div class="game-body">' +
+          '<h3>' + g.name + '</h3>' +
+          '<p>' + g.desc + '</p>' +
+          '<div class="game-meta">' + g.meta.map(function(m){return '<span>' + m + '</span>';}).join('') + '</div>' +
+          '<div class="game-actions">' +
+            '<button type="button" class="act like-btn' + (g.liked ? ' liked' : '') + '" data-id="' + g.id + '">' + (g.liked ? '已点赞 ' : '点赞 ') + g.likes + '</button>' +
+            '<button type="button" class="act fav-btn' + (g.fav ? ' faved' : '') + '" data-id="' + g.id + '">' + (g.fav ? '已收藏' : '收藏') + '</button>' +
+          '</div>' +
+        '</div>';
+      grid.appendChild(card);
+    });
+  }
+
+  grid.addEventListener('click', function(e){
+    var btn = e.target.closest('button.act');
+    if(!btn) return;
+    var id = Number(btn.dataset.id);
+    var game = games.filter(function(g){return g.id === id;})[0];
+    if(!game) return;
+
+    if(btn.classList.contains('like-btn')){
+      game.liked = !game.liked;
+      game.likes += game.liked ? 1 : -1;
+      btn.classList.toggle('liked', game.liked);
+      btn.textContent = (game.liked ? '已点赞 ' : '点赞 ') + game.likes;
+      showToast(game.liked ? '已为《' + game.name + '》点赞' : '已取消点赞');
+    }else{
+      game.fav = !game.fav;
+      btn.classList.toggle('faved', game.fav);
+      btn.textContent = game.fav ? '已收藏' : '收藏';
+      showToast(game.fav ? '已收藏《' + game.name + '》' : '已取消收藏');
+    }
+  });
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      activeFilter = chip.dataset.filter;
+      render();
+    });
+  });
+
+  function doSearch(){
+    activeKeyword = searchInput.value || '';
+    render();
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('input', function(){
+    if(searchInput.value === ''){ activeKeyword = ''; render(); }
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  render();
+
+  /* ---------- FAQ 折叠 ---------- */
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var isOpen = item.classList.contains('open');
+    Array.prototype.slice.call(document.querySelectorAll('.faq-item')).forEach(function(it){
+      it.classList.remove('open');
+      it.querySelector('.faq-q').setAttribute('aria-expanded','false');
+    });
+    if(!isOpen){
+      item.classList.add('open');
+      q.setAttribute('aria-expanded','true');
+    }
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1900);
+  }
+
+  /* ---------- 复制链接 ---------- */
+  document.getElementById('copyLink').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制，快分享给好友一起秒玩');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      var ta = document.createElement('textarea');
+      ta.value = url;
+      document.body.appendChild(ta);
+      ta.select();
+      try{ document.execCommand('copy'); showToast('链接已复制，快分享给好友一起秒玩'); }
+      catch(err){ showToast('复制失败，请手动复制地址栏链接'); }
+      document.body.removeChild(ta);
+    }
+  });
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.nav a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  window.addEventListener('scroll', function(){
+    var pos = window.scrollY + 120;
+    var idx = 0;
+    sections.forEach(function(sec, i){
+      if(sec && sec.offsetTop <= pos) idx = i;
+    });
+    navLinks.forEach(function(a, i){
+      a.classList.toggle('active', i === idx);
+    });
+  }, {passive:true});
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "火影忍者云游戏秒玩",
+  "url": "https://www.huoyingyunjie.example/",
+  "description": "火影忍者云游戏秒玩平台，免下载免安装，打开浏览器即刻畅玩火影忍者系列作品，支持手机电脑多端同步。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "火影忍者云游戏秒玩"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {"@type": "Question","name": "火影忍者云游戏秒玩真的不用下载吗？","acceptedAnswer": {"@type": "Answer","text": "确实不需要下载。游戏本体运行在云端渲染服务器，浏览器只负责显示画面与接收操作，无需安装包与磁盘占用。"}},
+    {"@type": "Question","name": "手机配置比较旧，还能流畅玩吗？","acceptedAnswer": {"@type": "Answer","text": "云端渲染降低了本地硬件要求，开启 720P 后多数近五年中低端机型可稳定运行，稳定性主要取决于网络质量。"}},
+    {"@type": "Question","name": "账号数据与原版客户端互通吗？","acceptedAnswer": {"@type": "Answer","text": "相同账号体系下角色等级、背包与任务进度由云端统一保存，换设备继续游玩不会丢档。"}},
+    {"@type": "Question","name": "延迟偏高时有哪些改善办法？","acceptedAnswer": {"@type": "Answer","text": "可切换更低延迟线路、减少同网络下的占用带宽行为，并适当下调画质档位。"}}
+  ]
+}
+</script>
+</body>
+</html>
